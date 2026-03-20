@@ -1,8 +1,9 @@
 {
 	"name": "@vikingdadmedic/svelte-windows",
-	"version": "0.1.12",
+	"version": "0.1.13",
 	"publishConfig": {
-		"registry": "https://npm.pkg.github.com"
+		"registry": "https://npm.pkg.github.com",
+		"access": "public"
 	},
 	"description": "A draggable and resizable window manager that works seamlessly in you projects. Works in scroll areas, overflow situations. Includes window stacking based on how recently it was active.",
 	"license": "MIT",
